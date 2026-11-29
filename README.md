@@ -55,3 +55,6 @@ npm run build
 ├── package.json
 └── tsconfig.json
 ```
+
+Sample:
+<img width="1465" height="832" alt="DrWebpage" src="https://github.com/user-attachments/assets/c6a760c1-aa57-4dfd-8ab0-fbf071c2012b" />
